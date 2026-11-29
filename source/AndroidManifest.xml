@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.simplesecurity.wearkeyboard" android:versionCode="12" android:versionName="0.1.11">
+
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="33" />
+
+    <application android:label="WearKeyboard" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar">
+
+        <service android:name=".WearInputService" android:label="WearKeyboard" android:exported="true" android:permission="android.permission.BIND_INPUT_METHOD">
+
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+
+            <meta-data android:name="android.view.im" android:resource="@xml/input_method" />
+        </service>
+
+        <activity android:name=".TestActivity" android:process=":test" android:windowSoftInputMode="adjustResize" android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+    </application>
+</manifest>
