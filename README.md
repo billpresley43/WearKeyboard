@@ -1,3 +1,24 @@
+## Project Status
+
+WearKeyboard is now a legacy standalone project.
+
+Active development has moved to **WearHunter Terminal**,
+which integrates WearKeyboard directly into a circular
+Wear OS terminal.
+
+**New project:**
+https://github.com/billpresley43/WearHunter-Terminal
+
+**Latest terminal releases:**
+https://github.com/billpresley43/WearHunter-Terminal/releases
+
+Existing WearKeyboard releases and source code remain
+available for users who prefer a standalone keyboard.
+
+Thank you to everyone who helped develop and test this project.
+
+---
+
 # WearKeyboard v0.1.11
 
 A lightweight Android input method for small, round Wear OS displays and terminal use.
